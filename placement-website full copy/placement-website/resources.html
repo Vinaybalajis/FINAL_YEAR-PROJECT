@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resources - Placement Hub</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+    }
+
+    /* HEADER */
+    header {
+      background: #002244;
+      color: white;
+      padding: 15px 25px; /* reduced height */
+    }
+
+    .container {
+      display: flex;
+      justify-content: space-between; /* logo left, links right */
+      align-items: center;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .logo {
+      font-size: 24px; /* smaller logo text */
+      font-weight: 700;
+      color: white;
+      margin: 0;
+    }
+
+    .main-nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 500;
+      font-size: 16px;
+      transition: color 0.3s ease;
+    }
+
+    .main-nav a:hover {
+      color: #00aaff; /* color change on hover */
+      text-decoration: none; /* no underline */
+    }
+
+    /* RESOURCES GRID */
+    .resources-container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .resource-card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+      position: relative;
+      text-align: center;
+    }
+
+    .resource-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0, 123, 255, 0.3);
+      cursor: pointer;
+    }
+
+    .resource-card i {
+      font-size: 28px;
+      color: #0056b3;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .resource-card h3 {
+      margin-top: 0;
+      font-size: 20px;
+      color: #002244;
+    }
+
+    .resource-card p {
+      font-size: 15px;
+      color: #555;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <h1 class="logo">Placement Resources</h1>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="next-page.html">Menu</a>
+        <a href="rounds.html">Rounds</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="resources-container">
+
+      <a href="https://www.indiabix.com/" target="_blank" class="resource-card">
+        <i class="fas fa-calculator"></i>
+        <h3>IndiaBix</h3>
+        <p>Aptitude, reasoning, verbal ability, and interview questions with solutions.</p>
+      </a>
+
+      <a href="https://ocw.mit.edu/" target="_blank" class="resource-card">
+        <i class="fas fa-university"></i>
+        <h3>MIT OpenCourseWare</h3>
+        <p>Free courses, notes, and video lectures from MIT on multiple disciplines.</p>
+      </a>
+
+      <a href="https://www.khanacademy.org/" target="_blank" class="resource-card">
+        <i class="fas fa-graduation-cap"></i>
+        <h3>Khan Academy</h3>
+        <p>Free lessons on math, science, programming, and more with exercises.</p>
+      </a>
+
+      <a href="https://www.geeksforgeeks.org/" target="_blank" class="resource-card">
+        <i class="fas fa-code"></i>
+        <h3>GeeksforGeeks</h3>
+        <p>Programming tutorials, coding problems, and computer science articles.</p>
+      </a>
+
+      <a href="https://www.coursera.org/courses?query=free" target="_blank" class="resource-card">
+        <i class="fas fa-book-open"></i>
+        <h3>Coursera Free Courses</h3>
+        <p>Free online courses on business, technology, and personal development.</p>
+      </a>
+
+      <a href="https://ocw.tudelft.nl/" target="_blank" class="resource-card">
+        <i class="fas fa-chalkboard-teacher"></i>
+        <h3>Delft OpenCourseWare</h3>
+        <p>Free technical and engineering courses from Delft University of Technology.</p>
+      </a>
+
+      <a href="https://plato.stanford.edu/" target="_blank" class="resource-card">
+        <i class="fas fa-lightbulb"></i>
+        <h3>Stanford Encyclopedia of Philosophy</h3>
+        <p>In-depth academic articles on philosophy, ethics, and human thought.</p>
+      </a>
+
+      <a href="https://archive.org/details/texts" target="_blank" class="resource-card">
+        <i class="fas fa-archive"></i>
+        <h3>Internet Archive Books</h3>
+        <p>Millions of free eBooks, articles, and old manuscripts available online.</p>
+      </a>
+
+      <a href="https://www.gutenberg.org/" target="_blank" class="resource-card">
+        <i class="fas fa-book"></i>
+        <h3>Project Gutenberg</h3>
+        <p>Free access to over 60,000 eBooks, including classics and reference texts.</p>
+      </a>
+
+      <a href="https://oyc.yale.edu/" target="_blank" class="resource-card">
+        <i class="fas fa-video"></i>
+        <h3>Yale Open Courses</h3>
+        <p>Free lectures and reading materials from Yale University professors.</p>
+      </a>
+
+      <a href="https://ocw.iu.edu/" target="_blank" class="resource-card">
+        <i class="fas fa-laptop-code"></i>
+        <h3>Indiana University Open</h3>
+        <p>Open educational resources in multiple subjects from Indiana University.</p>
+      </a>
+
+      <a href="https://openstax.org/" target="_blank" class="resource-card">
+        <i class="fas fa-book-reader"></i>
+        <h3>OpenStax</h3>
+        <p>Free, peer-reviewed textbooks for students and educators worldwide.</p>
+      </a>
+
+      <a href="https://nptel.ac.in/" target="_blank" class="resource-card">
+        <i class="fas fa-chalkboard"></i>
+        <h3>NPTEL</h3>
+        <p>Government of India initiative providing free video lectures and assignments.</p>
+      </a>
+
+      <a href="https://www.edx.org/" target="_blank" class="resource-card">
+        <i class="fas fa-globe"></i>
+        <h3>edX Free Courses</h3>
+        <p>Global platform for free courses from top universities like Harvard & MIT.</p>
+      </a>
+
+      <a href="https://scholar.google.com/" target="_blank" class="resource-card">
+        <i class="fas fa-search"></i>
+        <h3>Google Scholar</h3>
+        <p>Search engine for scholarly articles, research papers, and academic content.</p>
+      </a>
+
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loading...</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f5f7fa;
+      font-family: Arial, sans-serif;
+    }
+
+    .loader-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .book {
+      width: 60px;
+      height: 45px;
+      position: relative;
+      perspective: 1000px;
+    }
+
+    .page {
+      width: 60px;
+      height: 45px;
+      background: #fff;
+      border: 2px solid #1E2A38;
+      position: absolute;
+      transform-origin: left;
+      animation: flip 1.5s infinite ease-in-out;
+    }
+
+    .page:nth-child(2) {
+      animation-delay: 0.3s;
+    }
+
+    .page:nth-child(3) {
+      animation-delay: 0.6s;
+    }
+
+    @keyframes flip {
+      0% { transform: rotateY(0); }
+      50% { transform: rotateY(-180deg); }
+      100% { transform: rotateY(-180deg); }
+    }
+
+    .loading-text {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #1E2A38;
+      font-weight: bold;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="loader-container">
+  <div class="bar-wave">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+  <div class="loading-text">Loading Sir MVIT Placement Hub...</div>
+</div>
+
+<style>
+  .bar-wave {
+    display: flex;
+    gap: 5px;
+    align-items: flex-end;
+  }
+
+  .bar-wave span {
+    width: 6px;
+    height: 20px;
+    background: #1E2A38;
+    animation: wave 1s infinite;
+  }
+
+  .bar-wave span:nth-child(2) { animation-delay: 0.1s; }
+  .bar-wave span:nth-child(3) { animation-delay: 0.2s; }
+  .bar-wave span:nth-child(4) { animation-delay: 0.3s; }
+  .bar-wave span:nth-child(5) { animation-delay: 0.4s; }
+
+  @keyframes wave {
+    0%, 40%, 100% { transform: scaleY(0.3); }
+    20% { transform: scaleY(1); }
+  }
+</style>
+
+  <script>
+    setTimeout(() => {
+      window.location.href = "next-page.html"; 
+    }, 3000); // 2.5 seconds delay
+  </script>
+</body>
+</html>

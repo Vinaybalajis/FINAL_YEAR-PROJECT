@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS – 50 Q&A</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom, #f0f7fb, #ffffff);
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #1E2A38;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 26px;
+    }
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+    h2 {
+      color: #1E2A38;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+      font-size: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+      padding: 20px;
+    }
+    .question {
+      font-weight: 600;
+      margin-bottom: 10px;
+      font-size: 15px;
+    }
+    .answer {
+      font-size: 14px;
+      color: #555;
+    }
+    .divider {
+      border-top: 1px dashed #ddd;
+      margin: 15px 0;
+    }
+    footer {
+      background: #1E2A38;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+    .back {
+      display: inline-block;
+      margin-top: 15px;
+      text-decoration: none;
+      color: #1E2A38;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Operating System – 50 Questions & Answers</h1>
+  </header>
+
+  <main>
+    <h2>Question Set</h2>
+    <div class="card">
+      <div class="question">Q1. What is a process?</div>
+      <div class="answer">A process is a program in execution, containing code, data, stack, and program counter.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q2. Difference between process and thread?</div>
+      <div class="answer">A process has its own memory space, while threads share the same memory within a process.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q3. States of a process?</div>
+      <div class="answer">New, Ready, Running, Waiting, and Terminated.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q4. What is PCB?</div>
+      <div class="answer">Process Control Block holds process information like ID, state, registers, and scheduling info.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q5. What is context switching?</div>
+      <div class="answer">Saving and restoring process state so CPU can switch between processes.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q6. What is a system call?</div>
+      <div class="answer">A request from a program to the OS for a service (file access, process creation).</div>
+      <div class="divider"></div>
+
+      <div class="question">Q7. What is scheduling?</div>
+      <div class="answer">The OS decides which process runs next to optimize CPU use and responsiveness.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q8. Types of CPU scheduling?</div>
+      <div class="answer">FCFS, SJF, Round Robin, Priority, and Multilevel Queue.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q9. What is starvation?</div>
+      <div class="answer">A process waits indefinitely due to repeated preference of higher-priority processes.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q10. What is aging?</div>
+      <div class="answer">Gradually increasing priority of waiting processes to prevent starvation.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q11. Define deadlock.</div>
+      <div class="answer">When processes wait indefinitely for resources held by each other.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q12. Conditions for deadlock?</div>
+      <div class="answer">Mutual Exclusion, Hold & Wait, No Preemption, Circular Wait.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q13. Deadlock vs starvation?</div>
+      <div class="answer">Deadlock: no progress possible. Starvation: indefinite wait but possible progress.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q14. How to prevent deadlock?</div>
+      <div class="answer">By breaking at least one of the four conditions, e.g., avoiding circular wait.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q15. What is a semaphore?</div>
+      <div class="answer">A synchronization primitive using wait() and signal() to manage resources.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q16. Binary vs counting semaphore?</div>
+      <div class="answer">Binary: 0/1 values, like a mutex. Counting: multiple values for multiple resources.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q17. Semaphore vs mutex?</div>
+      <div class="answer">Mutex only for mutual exclusion, semaphore for signaling and resource management.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q18. What is a critical section?</div>
+      <div class="answer">Part of code accessing shared resources, requiring exclusive execution.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q19. Critical section requirements?</div>
+      <div class="answer">Mutual Exclusion, Progress, and Bounded Waiting.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q20. What is IPC?</div>
+      <div class="answer">Inter-process communication, e.g., message passing or shared memory.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q21. What is thrashing?</div>
+      <div class="answer">When CPU spends more time swapping than executing processes.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q22. What is paging?</div>
+      <div class="answer">Memory divided into fixed-size pages to avoid external fragmentation.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q23. What is segmentation?</div>
+      <div class="answer">Memory divided into variable-sized segments based on logical divisions.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q24. Paging vs segmentation?</div>
+      <div class="answer">Paging: fixed-size, Segmentation: variable-size based on program structure.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q25. What is virtual memory?</div>
+      <div class="answer">Technique allowing execution of processes larger than physical memory using disk.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q26. What is demand paging?</div>
+      <div class="answer">Pages are loaded only when needed, not in advance.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q27. What is a page fault?</div>
+      <div class="answer">When a page is not in memory, requiring it to be fetched from disk.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q28. What is page replacement?</div>
+      <div class="answer">Replacing an old page in memory when a new one needs to be loaded.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q29. Page replacement algorithms?</div>
+      <div class="answer">FIFO, LRU, Optimal, Clock.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q30. Belady’s Anomaly?</div>
+      <div class="answer">In FIFO, more frames may cause more page faults.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q31. What is a kernel?</div>
+      <div class="answer">The OS core managing hardware, CPU, and system calls.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q32. Monolithic vs microkernel?</div>
+      <div class="answer">Monolithic: all services in kernel. Microkernel: minimal kernel, rest in user space.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q33. What are system programs?</div>
+      <div class="answer">Programs supporting apps, like file managers and compilers.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q34. What is spooling?</div>
+      <div class="answer">Storing data temporarily for devices, e.g., print spooling.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q35. Multitasking vs multithreading vs multiprocessing?</div>
+      <div class="answer">Multitasking: many tasks, one CPU. Multithreading: many threads in a process. Multiprocessing: multiple CPUs.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q36. Preemptive vs non-preemptive scheduling?</div>
+      <div class="answer">Preemptive: CPU taken before completion. Non-preemptive: only released voluntarily.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q37. What is turnaround time?</div>
+      <div class="answer">Total time from submission to completion of a process.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q38. What is response time?</div>
+      <div class="answer">Time from submission until the first response is produced.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q39. What is throughput?</div>
+      <div class="answer">Number of processes completed per unit time.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q40. Logical vs physical address?</div>
+      <div class="answer">Logical is generated by CPU, physical is actual memory location.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q41. What is address binding?</div>
+      <div class="answer">Mapping logical to physical address at compile, load, or execution time.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q42. What is fragmentation?</div>
+      <div class="answer">Wasted memory space: internal (inside blocks) or external (between blocks).</div>
+      <div class="divider"></div>
+
+      <div class="question">Q43. What is swapping?</div>
+      <div class="answer">Moving processes in/out of memory to free space.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q44. What is a bootloader?</div>
+      <div class="answer">A program that loads the OS into memory on startup.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q45. What is a daemon?</div>
+      <div class="answer">A background process providing services continuously.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q46. What is cache memory?</div>
+      <div class="answer">High-speed memory between CPU and RAM to speed access.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q47. What is time sharing?</div>
+      <div class="answer">OS allowing multiple users via CPU time-slicing.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q48. User mode vs kernel mode?</div>
+      <div class="answer">User mode: limited privileges. Kernel mode: full hardware access.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q49. What is RTOS?</div>
+      <div class="answer">Real-time OS processes data with strict timing, often in embedded systems.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q50. What is Banker’s Algorithm?</div>
+      <div class="answer">A deadlock avoidance algorithm ensuring safe resource allocation.</div>
+      <br>
+      <a class="back" href="round2.html">← Back to Rounds Overview</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 OS Q&A Resource</p>
+  </footer>
+</body>
+</html>

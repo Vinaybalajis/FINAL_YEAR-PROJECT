@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Placement Hub</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    /* Page background + font */
+    body {
+      background: #f5f7fa;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Card-style form box */
+    .form-container {
+      max-width: 400px;
+      margin: 80px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .form-container h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .form-container input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    /* Login Button */
+    .form-container button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 15px;
+      background: #1E2A38; /* Solid deep navy */
+      border: none;
+      color: white;
+      font-size: 15px;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .form-container button:hover {
+        background: #3d83e6; /* solid blue */
+    }
+
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Sir MVIT Placement Hub</h1>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="overview.html">Overview</a>
+        <a href="rounds.html">Rounds</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html">Contact</a>
+        
+        <a href="signup.html">Signup</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Login Form -->
+  <div class="form-container">
+    <h2>Welcome Back</h2>
+    <form id="login-form">
+      <input type="email" id="login-email" placeholder="Email" required>
+      <input type="password" id="login-password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+  </div>
+
+  <!-- Firebase Auth Script -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.1.0/firebase-app.js";
+    import { getAuth, signInWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/12.1.0/firebase-auth.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyCUI8siCc3NYeSwtwDoSsXk8HpilVppSh8",
+      authDomain: "placement-website-dab79.firebaseapp.com",
+      projectId: "placement-website-dab79",
+      storageBucket: "placement-website-dab79.appspot.com",
+      messagingSenderId: "316852068295",
+      appId: "1:316852068295:web:58c3d1a0e82819a0b7c3e2"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+
+    document.getElementById("login-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const email = document.getElementById("login-email").value;
+      const password = document.getElementById("login-password").value;
+
+      signInWithEmailAndPassword(auth, email, password)
+        .then((userCredential) => {
+          // Redirect to loader after successful login
+          window.location.href = "loader.html";
+        })
+        .catch((error) => {
+          // Redirect to error page on failure
+          window.location.href = "login-error.html";
+        });
+    });
+  </script>
+</body>
+</html>

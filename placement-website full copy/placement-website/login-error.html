@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Error - Placement Hub</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    body {
+      background: #f5f7fa;
+      font-family: Arial, sans-serif;
+    }
+
+    .error-container {
+      max-width: 400px;
+      margin: 100px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .error-container h2 {
+      margin-bottom: 15px;
+      color: #d9534f; /* Bootstrap danger red */
+    }
+
+    .error-container p {
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .error-container a {
+      display: inline-block;
+      padding: 12px 20px;
+      background: #1E2A38; /* deep navy */
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .error-container a:hover {
+      background: #3d83e6; /* blue */
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Sir MVIT Placement Hub</h1>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="overview.html">Overview</a>
+        <a href="rounds.html">Rounds</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="active">Login</a>
+        <a href="signup.html">Signup</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Error Box -->
+  <div class="error-container">
+    <h2>Login Failed</h2>
+    <p>We couldn't sign you in. Please check your email and password and try again.</p>
+    <a href="login.html">Back to Login</a>
+  </div>
+</body>
+</html>

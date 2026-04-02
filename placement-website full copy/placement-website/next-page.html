@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <style>
+  body {
+    display: none;
+  }
+  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Placement Process - Sir MVIT</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <!-- Firebase v9 Modular SDK -->
+  <script type="module">
+    // Import Firebase SDKs
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/9.6.1/firebase-app.js";
+    import { getAuth, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/9.6.1/firebase-auth.js";
+
+    // 🔹 Replace with your Firebase project config
+    const firebaseConfig = {
+      apiKey: "AIzaSyCUI8siCc3NYeSwtwDoSsXk8HpilVppSh8",
+      authDomain: "placement-website-dab79.firebaseapp.com",
+      projectId: "placement-website-dab79",
+    };
+
+    // Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+
+    // Protect the page
+    onAuthStateChanged(auth, (user) => {
+      if (user) {
+        document.body.style.display = "block"; // show only if logged in
+      } else {
+        window.location.href = "login.html"; // redirect if not logged in
+      }
+    });
+
+    // Wait for DOM to load before adding logout event
+    window.addEventListener("DOMContentLoaded", () => {
+      lucide.createIcons();
+
+      const logoutBtn = document.getElementById("logoutBtn");
+      if (logoutBtn) {
+        logoutBtn.addEventListener("click", () => {
+          signOut(auth)
+            .then(() => {
+              window.location.href = "index.html";
+            })
+            .catch((error) => {
+              console.error("Logout error:", error);
+            });
+        });
+      }
+    });
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Sir MVIT Placement Hub</h1>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="rounds.html">Rounds</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html">Contact</a>
+        <!-- Logout Button -->
+        <button id="logoutBtn">Logout</button>
+
+        <!-- Logout Button styles -->
+        <style>
+        #logoutBtn {
+          background-color: red;
+          color: white;
+          border: none;
+          padding: 10px 20px;
+          border-radius: 5px;
+          cursor: pointer;
+          font-weight: bold;
+          margin-left: 20px; /* keeps your left spacing */
+        }
+
+        #logoutBtn:hover {
+          background-color: darkred;
+        }
+        </style>
+
+
+      </nav>
+    </div>
+  </header>
+
+  <a href="overview.html" class="section-link">
+    <div class="six-section-wrapper">
+      <div class="section-block">
+        <i data-lucide="briefcase" class="icon"></i>
+        <h2>Overview</h2>
+        <p>A quick look at what this placement portal offers for students and recruiters.</p>
+      </div>
+  </a>
+
+  <a href="rounds.html" class="section-link">
+    <div class="section-block">
+      <i data-lucide="clipboard-list" class="icon"></i>
+      <h2>Rounds</h2>
+      <p>Understand the recruitment rounds conducted by companies in our campus drives.</p>
+    </div>
+  </a>
+
+  <a href="round1.html" class="section-link">
+    <div class="section-block">
+      <i data-lucide="file-text" class="icon"></i>
+      <h2>Round I: Online Test Details</h2>
+      <p>This section will break down the first hurdle – the aptitude, coding, and MCQ rounds with platform info.</p>
+    </div>
+  </a>
+
+  <a href="round2.html" class="section-link">
+    <section class="section-block">
+      <i data-lucide="code" class="icon"></i>
+      <h2>Round II: Technical Interview Guide</h2>
+      <p>Tips, key subjects, project prep, and how to handle grilling questions — everything you need for Round 2.</p>
+    </section>
+  </a>
+
+  <a href="round3.html" class="section-link">
+    <section class="section-block">
+      <i data-lucide="users" class="icon"></i>
+      <h2>Round III: HR Interview Prep</h2>
+      <p>We'll cover what HRs are really looking for, common questions, and how to leave a lasting impression.</p>
+    </section>
+  </a>
+
+  <a href="resources.html" class="section-link">
+    <section class="section-block">
+      <i data-lucide="book-open" class="icon"></i>
+      <h2>Resources & Further Reading</h2>
+      <p>Helpful links, PDFs, and bonus material to give you the edge others don’t have.</p>
+    </section>
+  </a>
+</body>
+</html>

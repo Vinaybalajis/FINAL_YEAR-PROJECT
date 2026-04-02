@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DBMS – 50 Q&A</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom, #f0f7fb, #ffffff);
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #1E2A38;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 26px;
+    }
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+    h2 {
+      color: #1E2A38;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+      font-size: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+      padding: 20px;
+    }
+    .question {
+      font-weight: 600;
+      margin-bottom: 10px;
+      font-size: 15px;
+    }
+    .answer {
+      font-size: 14px;
+      color: #555;
+    }
+    .divider {
+      border-top: 1px dashed #ddd;
+      margin: 15px 0;
+    }
+    footer {
+      background: #1E2A38;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>DBMS – 50 Questions & Answers</h1>
+  </header>
+
+  <main>
+    <h2>Question Set</h2>
+    <div class="card">
+      <div class="question">Q1. What is DBMS?</div>
+      <div class="answer">A Database Management System (DBMS) is software that allows creation, management, and manipulation of databases.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q2. Difference between DBMS and RDBMS?</div>
+      <div class="answer">DBMS stores data as files, while RDBMS stores data in tables with relationships defined by keys.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q3. What is SQL?</div>
+      <div class="answer">SQL (Structured Query Language) is used to interact with relational databases.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q4. Define primary key.</div>
+      <div class="answer">A primary key uniquely identifies each record in a table and cannot contain NULL values.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q5. Define foreign key.</div>
+      <div class="answer">A foreign key establishes a relationship between two tables by referencing the primary key of another table.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q6. What is normalization?</div>
+      <div class="answer">Normalization is the process of organizing data to minimize redundancy and improve consistency.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q7. What is denormalization?</div>
+      <div class="answer">Denormalization is the process of combining normalized tables to improve query performance.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q8. Explain 1NF.</div>
+      <div class="answer">1NF ensures that table columns contain atomic values and each record is unique.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q9. Explain 2NF.</div>
+      <div class="answer">2NF removes partial dependency; every non-key attribute must depend on the whole primary key.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q10. Explain 3NF.</div>
+      <div class="answer">3NF removes transitive dependency; non-key attributes must depend only on the primary key.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q11. What is BCNF?</div>
+      <div class="answer">Boyce–Codd Normal Form ensures stricter rules than 3NF, eliminating anomalies caused by overlapping candidate keys.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q12. What are indexes?</div>
+      <div class="answer">Indexes speed up data retrieval by creating pointers to data rows in tables.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q13. What is a clustered index?</div>
+      <div class="answer">A clustered index sorts and stores the rows of a table physically according to the index key.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q14. What is a non-clustered index?</div>
+      <div class="answer">A non-clustered index creates a separate structure that points to the actual rows.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q15. What is a transaction?</div>
+      <div class="answer">A transaction is a unit of work performed against a database, ensuring consistency.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q16. What are ACID properties?</div>
+      <div class="answer">ACID stands for Atomicity, Consistency, Isolation, and Durability—principles ensuring reliable transactions.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q17. What is deadlock?</div>
+      <div class="answer">Deadlock occurs when two or more transactions block each other by holding resources needed by the other.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q18. How can deadlocks be prevented?</div>
+      <div class="answer">By resource ordering, timeout mechanisms, and proper transaction design.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q19. What is a cursor?</div>
+      <div class="answer">A cursor is a database object used to retrieve, manipulate, and navigate through a result set row by row.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q20. What is a view?</div>
+      <div class="answer">A view is a virtual table derived from the result of a query on one or more tables.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q21. Difference between DELETE and TRUNCATE?</div>
+      <div class="answer">DELETE removes rows with conditions and logs each operation, while TRUNCATE removes all rows quickly without logging each.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q22. Difference between DROP and TRUNCATE?</div>
+      <div class="answer">DROP removes the table structure entirely, TRUNCATE only removes data but keeps the structure.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q23. What is a stored procedure?</div>
+      <div class="answer">A stored procedure is a precompiled set of SQL statements stored in the database.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q24. What is a trigger?</div>
+      <div class="answer">A trigger is a procedure that automatically executes in response to certain events on a table.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q25. What is a schema?</div>
+      <div class="answer">A schema is the logical structure of the database, defining tables, relationships, and constraints.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q26. What is a candidate key?</div>
+      <div class="answer">Candidate keys are attributes that can uniquely identify tuples in a relation.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q27. What is a composite key?</div>
+      <div class="answer">A composite key is formed when multiple attributes are combined to form a primary key.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q28. What is a surrogate key?</div>
+      <div class="answer">A surrogate key is an artificially generated key used when no natural primary key exists.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q29. What are constraints?</div>
+      <div class="answer">Constraints are rules applied to data in tables, such as NOT NULL, UNIQUE, CHECK, and FOREIGN KEY.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q30. Difference between UNION and UNION ALL?</div>
+      <div class="answer">UNION removes duplicates from combined results, while UNION ALL keeps all rows including duplicates.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q31. What is a subquery?</div>
+      <div class="answer">A subquery is a query nested inside another SQL query.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q32. Difference between correlated and non-correlated subquery?</div>
+      <div class="answer">A non-correlated subquery runs independently, while a correlated subquery depends on values from the outer query.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q33. What is a join?</div>
+      <div class="answer">A join combines rows from two or more tables based on a related column.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q34. Types of joins?</div>
+      <div class="answer">INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN, CROSS JOIN, SELF JOIN.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q35. What is self join?</div>
+      <div class="answer">A self join is a join of a table with itself to compare rows within the same table.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q36. What is an alias in SQL?</div>
+      <div class="answer">An alias renames a table or column temporarily for readability or convenience in queries.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q37. Difference between DDL and DML?</div>
+      <div class="answer">DDL (Data Definition Language) defines structure (CREATE, DROP), while DML (Data Manipulation Language) modifies data (INSERT, UPDATE, DELETE).</div>
+      <div class="divider"></div>
+
+      <div class="question">Q38. What is TCL?</div>
+      <div class="answer">TCL (Transaction Control Language) commands manage transactions: COMMIT, ROLLBACK, SAVEPOINT.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q39. What is DCL?</div>
+      <div class="answer">DCL (Data Control Language) controls permissions: GRANT and REVOKE.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q40. What is an ER diagram?</div>
+      <div class="answer">An Entity-Relationship diagram models database structure with entities, attributes, and relationships.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q41. What is a relationship in DBMS?</div>
+      <div class="answer">A relationship defines how two entities are related: one-to-one, one-to-many, many-to-many.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q42. Difference between strong and weak entity?</div>
+      <div class="answer">Strong entities have a primary key, weak entities depend on a strong entity for identification.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q43. What is referential integrity?</div>
+      <div class="answer">Referential integrity ensures foreign keys correctly reference valid primary key values.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q44. What is data independence?</div>
+      <div class="answer">Data independence means application programs are not affected by changes in data storage structure.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q45. Logical vs physical data independence?</div>
+      <div class="answer">Logical: change in schema without affecting apps. Physical: change in storage without affecting schema.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q46. What is a checkpoint?</div>
+      <div class="answer">A checkpoint is a mechanism where all database changes are saved permanently, aiding recovery.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q47. Difference between OLAP and OLTP?</div>
+      <div class="answer">OLTP supports day-to-day transaction processing, while OLAP supports analytical queries and reporting.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q48. What is data warehousing?</div>
+      <div class="answer">A data warehouse is a centralized repository optimized for analysis and reporting.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q49. What is data mining?</div>
+      <div class="answer">Data mining is the process of discovering patterns and knowledge from large datasets.</div>
+      <div class="divider"></div>
+
+      <div class="question">Q50. What is the purpose of database triggers?</div>
+      <div class="answer">Triggers automatically execute predefined actions in response to table events like insert, update, or delete.</div>
+      <br>
+      <a class="back" href="round2.html">← Back to Rounds Overview</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 DBMS Q&A Resource</p>
+  </footer>
+</body>
+</html>

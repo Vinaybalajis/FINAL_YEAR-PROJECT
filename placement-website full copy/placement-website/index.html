@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Placement Hub</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* Added spacing between Login & Sign Up buttons */
+    #auth-buttons .btn {
+      margin: 0 5px;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Sir MVIT Placement Hub</h1>
+      <nav class="main-nav">
+        <a href="next-page.html">Menu</a>
+        <a href="overview.html">Overview</a>
+        <a href="rounds.html">Rounds</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header> 
+
+  <section class="hero">
+    <!-- Fullscreen Image Section -->
+    <section class="fullscreen-image">
+        <img src="assets/images/college-img.jpg" alt="College Image">
+    </section>
+  
+    <!-- Welcome Message Section -->
+    <section class="welcome-section">
+        <div class="container welcome-content">
+          <h1>Welcome to Sir MVIT Placement Page</h1>
+          <p>Your gateway to career success</p>
+          
+          <!-- Placeholder for buttons (JS will inject here if logged out) -->
+          <div id="auth-buttons"></div>
+        </div>
+    </section>
+  </section>
+
+  <!-- Firebase Setup -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.1.0/firebase-app.js";
+    import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/12.1.0/firebase-auth.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyCUI8siCc3NYeSwtwDoSsXk8HpilVppSh8",
+      authDomain: "placement-website-dab79.firebaseapp.com",
+      projectId: "placement-website-dab79",
+      storageBucket: "placement-website-dab79.appspot.com",
+      messagingSenderId: "316852068295",
+      appId: "1:316852068295:web:58c3d1a0e82819a0b7c3e2"
+    };
+
+    // Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+
+    // Inject login/signup buttons dynamically
+    const authButtonsContainer = document.getElementById("auth-buttons");
+
+    onAuthStateChanged(auth, (user) => {
+      if (!user) {
+        // If user is logged out → create login & signup buttons
+        const loginBtn = document.createElement("a");
+        loginBtn.href = "login.html";
+        loginBtn.className = "btn";
+        loginBtn.textContent = "Login";
+
+        const signupBtn = document.createElement("a");
+        signupBtn.href = "signup.html";
+        signupBtn.className = "btn";
+        signupBtn.textContent = "Sign Up";
+
+        authButtonsContainer.appendChild(loginBtn);
+        authButtonsContainer.appendChild(signupBtn);
+      }
+      // If logged in → do nothing (no buttons shown)
+    });
+  </script>
+</body>
+</html>
